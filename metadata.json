@@ -1,0 +1,5 @@
+{
+  "name": "LMCYCLE Pro - E-Commerce Experience",
+  "description": "A high-end, cyberpunk-themed React application for LMCYCLE, featuring a secured entry, dynamic product catalog, interactive size guide, and AI-powered bike selection assistance via Gemini.",
+  "requestFramePermissions": []
+}
